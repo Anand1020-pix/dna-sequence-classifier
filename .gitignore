@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/*.csv
+data/*.data
+models/*.pt
+!models/.gitkeep
